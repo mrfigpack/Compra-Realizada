@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado pela sua compra - Figurinha de Ouro</title>
+    <link rel="icon" type="image/x-icon" href="imagens/foto1.ico">
+    <link rel="icon" type="image/png" href="imagens/foto1.png">
+    <link rel="icon" type="image/jpeg" href="imagens/foto1.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes checkmark {
+            0% {
+                stroke-dashoffset: 100;
+            }
+            100% {
+                stroke-dashoffset: 0;
+            }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+        
+        .checkmark-path {
+            stroke-dasharray: 100;
+            stroke-dashoffset: 100;
+            animation: checkmark 1s ease-out 0.5s forwards;
+        }
+    </style>
+</head>
+<body class="h-full bg-gray-50 text-gray-900 font-sans">
+    <div class="min-h-full flex items-center justify-center p-6">
+        <div class="max-w-2xl w-full">
+            
+            <!-- Ícone de sucesso -->
+            <div class="text-center mb-8 fade-in">
+                <div class="inline-flex items-center justify-center w-20 h-20 bg-green-100 rounded-full mb-6">
+                    <svg class="w-10 h-10 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path class="checkmark-path" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+                <h1 class="text-4xl font-bold text-gray-900 mb-2">Compra Realizada!</h1>
+                <p class="text-lg text-gray-600">Obrigado por adquirir o <strong>Figurinha de Ouro</strong></p>
+            </div>
+
+            <!-- Card principal -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 mb-8 fade-in" style="animation-delay: 0.2s;">
+                <div class="text-center mb-6">
+                    <svg class="w-12 h-12 text-blue-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                    <h2 class="text-2xl font-semibold text-gray-900 mb-2">Próximos Passos</h2>
+                    <p class="text-gray-600">Vamos enviar o acesso por email o mais rápido possível</p>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start space-x-3">
+                        <div class="flex-shrink-0 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                            <span class="text-blue-600 text-sm font-semibold">1</span>
+                        </div>
+                        <p class="text-gray-700">Verifique sua caixa de entrada nos próximos minutos</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <div class="flex-shrink-0 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                            <span class="text-blue-600 text-sm font-semibold">2</span>
+                        </div>
+                        <p class="text-gray-700">Não esqueça de verificar a pasta de spam</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <div class="flex-shrink-0 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                            <span class="text-blue-600 text-sm font-semibold">3</span>
+                        </div>
+                        <p class="text-gray-700">Siga as instruções no email para acessar o curso</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Novo Aluno -->
+            <div class="bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl p-8 text-white text-center fade-in" style="animation-delay: 0.4s;">
+                <div class="mb-4">
+                    <svg class="w-12 h-12 mx-auto mb-3" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 7V9C15 11.8 12.8 14 10 14S5 11.8 5 9V7L3 7V9C3 12.24 5.21 14.89 8.2 15.71C8.07 16.12 8 16.55 8 17C8 19.21 9.79 21 12 21S16 19.21 16 17C16 16.55 15.93 16.12 15.8 15.71C18.79 14.89 21 12.24 21 9Z"/>
+                    </svg>
+                    <div class="text-sm opacity-90 mb-1">TÍTULO DESBLOQUEADO</div>
+                    <h3 class="text-2xl font-bold">Novo Aluno</h3>
+                </div>
+                <p class="text-white/90 mb-4">
+                    Você agora faz parte da comunidade exclusiva do Figurinha de Ouro
+                </p>
+                <div class="inline-flex items-center px-4 py-2 bg-white/20 rounded-full text-sm font-medium">
+                    <div class="w-2 h-2 bg-green-400 rounded-full mr-2"></div>
+                    ATIVO
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="text-center mt-8 fade-in" style="animation-delay: 0.6s;">
+                <p class="text-gray-500 text-sm">
+                    Dúvidas? Entre em contato através do email: 
+                    <a href="mailto:contato.mrfigpack@gmail.com" class="text-blue-600 hover:text-blue-800 font-medium">contato.mrfigpack@gmail.com</a>
+                </p>
+            </div>
+        </div>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98b0f8eea2b90b0d',t:'MTc1OTg3NzU4My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
